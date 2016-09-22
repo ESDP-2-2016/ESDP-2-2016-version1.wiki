@@ -27,3 +27,8 @@ it commit -m ".gitignore is now working"
 
 git rm --cached [имя_файла]
 
+git log показывает все комиты
+git log --pretty=oneline  красиво показывает комиты их хеши
+
+gitk --all показывает древо, и много другой информации
+
