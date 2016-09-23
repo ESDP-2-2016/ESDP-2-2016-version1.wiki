@@ -43,3 +43,6 @@ git commit --amend -m "Add an author/email comment"  редактировани�
 
 git checkout test переключение на ветку test
 git merge master слияние ветки test в master
+
+git remote Узнать об именах удаленных репозиториев.
+git remote show origin более детальная информация
