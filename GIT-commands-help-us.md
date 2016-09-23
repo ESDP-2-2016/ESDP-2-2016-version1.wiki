@@ -15,7 +15,7 @@ git reflog покажет последние коммиты, откаты и т.
 
 git branch "название ветки" создание новой ветки.
 Если видите что ваша ветка зашла в тупик, удалить её можно с гитхаба или git branch -d "название ветки". Если ветка не с mergeна, то git branch -D "название ветки"
-
+git branch -a увидеть все ветки
 
 Команды для gitignora
 http://stackoverflow.com/questions/1139762/ignore-files-that-have-already-been-committed-to-a-git-repository
