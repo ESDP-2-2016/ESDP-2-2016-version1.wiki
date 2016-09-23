@@ -36,3 +36,5 @@ git revert HEAD откатывает тот коммит на котором HEA
 git revert HEAD --no-edit откатывает коммит и не меняет описание коммита.    gitk --all можно увидеть все изменения.
 
 
+git commit --amend -m "Add an author/email comment"  редактирование коммита, до push.
+
