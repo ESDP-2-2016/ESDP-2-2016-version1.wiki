@@ -40,3 +40,6 @@ git revert HEAD --no-edit откатывает коммит и не меняет
 
 git commit --amend -m "Add an author/email comment"  редактирование коммита, до push.
 
+
+git checkout test переключение на ветку test
+git merge master слияние ветки test в master
