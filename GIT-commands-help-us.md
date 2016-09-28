@@ -45,9 +45,11 @@ git checkout test переключение на ветку test
 git merge master слияние ветки test в master
 
 git remote Узнать об именах удаленных репозиториев.
+
 git remote show origin более детальная информация.
 git remote -v показывает с какого репозитория pull.
 git remote set-url origin new_url  после трансфера проекта нужно сменить url откуда будем стягивать(pull) наш проект. URL брать с кнопки Clone or download. Clone with SSH.
+
 git remote set-url origin git@github.com:ESDP-2016-2/ESDP-2-2016-version1.git
 
 git remote prune origin удалить все ветки, которых нет во внешнем репозитории (остаточные указтели на недействующие ветки
