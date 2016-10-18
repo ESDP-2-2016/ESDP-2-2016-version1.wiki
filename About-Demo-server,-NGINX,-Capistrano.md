@@ -25,6 +25,7 @@ sudo apt-get install nodejs
 Нужно скопировать ключ в файл config/secrets.yml  (вместо цифр поставить сгенерированный ключ)
 production:
   secret_key_base: 124124124143124124124124124124214
+И запушить на гит.
 
 2) После того как сервер успешно задеплоен, идем по этой ссылке https://gorails.com/deploy/ubuntu/16.04 Настройка NGINX на сервере
 
