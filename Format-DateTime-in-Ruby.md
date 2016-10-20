@@ -1,0 +1,1 @@
+https://hackhands.com/format-datetime-ruby/   Format DateTime in Ruby
